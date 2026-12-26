@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Irishman-Management-LLC/hunterkiller",
+  "title": "Hunter Killer",
+  "description": "Liquidation walls with snapshot age and evidence labels; keyless public MCP discovery and Free data.",
+  "version": "1.0.2",
+  "websiteUrl": "https://hunterkiller.io/for-agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hunterkiller.io/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Irishman-Management-LLC/hunterkiller-examples",
+    "source": "github"
+  }
+}

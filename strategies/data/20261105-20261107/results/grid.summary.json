@@ -1,0 +1,218 @@
+{
+  "model": "offline_5m_ohlcv_grid_replay_not_native_hummingbot",
+  "input_basis": "historical_public_wall_proxy",
+  "window_start": 1793836800,
+  "window_end": 1794009600,
+  "bars": 576,
+  "usable_input_bars": 509,
+  "missing_or_stale_input_bars": 67,
+  "initial_quote": 1000.0,
+  "final_quote": 998.2084216414804,
+  "net_quote": -1.7915783585195868,
+  "fees_quote": 1.1001224201325432,
+  "max_drawdown_quote": 1.7915783585195868,
+  "sell_fills_at_a_loss": 6,
+  "fee_each_side": 0.001,
+  "market_slippage": 0.0005,
+  "quote_notional_budget": 100.0,
+  "assumptions": [
+    "Next candle orders only",
+    "Strict cross for passive fills",
+    "Buys first and one side per bar",
+    "Losing boundary first on ambiguous bars",
+    "Market closes include slippage",
+    "Every remaining position closed at window end",
+    "No queue, depth, latency, spread or partial fill reconstruction",
+    "Five minute refresh differs from the script's 30 second refresh"
+  ],
+  "daily_equity_change": [
+    {
+      "utc_day": "2026-11-05",
+      "net_quote": -0.9869961242932277,
+      "ending_equity_quote": 999.0130038757068
+    },
+    {
+      "utc_day": "2026-11-06",
+      "net_quote": -0.8045822342263591,
+      "ending_equity_quote": 998.2084216414804
+    }
+  ],
+  "daily_basis": "Close mark to market; final day includes the simulated end-of-window close costs",
+  "fills": [
+    {
+      "bar_open": 1793883900,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793883900,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793884200,
+      "side": "sell",
+      "reason": "unavailable_or_time_limit",
+      "fee_quote": 0.09988418668207633,
+      "realized_net_quote": -0.3156975046057511
+    },
+    {
+      "bar_open": 1793885400,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.05000000000000001,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793885400,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793886000,
+      "side": "sell",
+      "reason": "unavailable_or_time_limit",
+      "fee_quote": 0.10003674204427226,
+      "realized_net_quote": -0.16329469777201666
+    },
+    {
+      "bar_open": 1793887200,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793887500,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.024993732004787942,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793887500,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.024993732004787945,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793887800,
+      "side": "buy",
+      "reason": "bid_before_stop",
+      "fee_quote": 2.6954679937709614e-05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793887800,
+      "side": "buy",
+      "reason": "bid_before_stop",
+      "fee_quote": 2.6954679937709614e-05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793887800,
+      "side": "sell",
+      "reason": "wall_stop",
+      "fee_quote": 0.09991811743499063,
+      "realized_net_quote": -0.3232154252651185
+    },
+    {
+      "bar_open": 1793889600,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793889900,
+      "side": "sell",
+      "reason": "unavailable_or_time_limit",
+      "fee_quote": 0.049967707978242556,
+      "realized_net_quote": -0.13225972973567934
+    },
+    {
+      "bar_open": 1793899200,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793899500,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.024981685939173884,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793899500,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.024981685939173884,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793900100,
+      "side": "sell",
+      "reason": "unavailable_or_time_limit",
+      "fee_quote": 0.10011091740071186,
+      "realized_net_quote": -0.052528766914946345
+    },
+    {
+      "bar_open": 1793975400,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.05,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793976900,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.024898357971683306,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793977200,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.012497666495920719,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793977200,
+      "side": "buy",
+      "reason": "bid_cross",
+      "fee_quote": 0.012497666495920719,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793977500,
+      "side": "buy",
+      "reason": "bid_before_stop",
+      "fee_quote": 0.00025425091207059583,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793977500,
+      "side": "buy",
+      "reason": "bid_before_stop",
+      "fee_quote": 0.00025425091207059583,
+      "realized_net_quote": null
+    },
+    {
+      "bar_open": 1793977500,
+      "side": "sell",
+      "reason": "wall_stop",
+      "fee_quote": 0.0997978105567842,
+      "realized_net_quote": -0.8045822342261886
+    }
+  ]
+}
